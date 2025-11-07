@@ -20,7 +20,7 @@ public class StandardGameLoop implements GameLoop {
         while (running) {
             long elapsedTime = System.nanoTime() - lastTickTime;
             lastTickTime = System.nanoTime();
-            tick.tick(elapsedTime);
+            tick.tick((double) elapsedTime / (double) nanosPerFixedTick);
 
             long elapsedFixedTime = System.nanoTime() - lastFixedTickTime;
             if (elapsedFixedTime >= nanosPerFixedTick) {

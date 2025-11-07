@@ -50,7 +50,7 @@ public class StandardAsciiGame extends AbstractAsciiGame {
     }
 
     @Override
-    public void tick(long deltaTime) {
+    public void tick(double deltaTime) {
         if (isKeyDown(KeyEvent.VK_SPACE)) {
             setFontSize(24);
         } else {

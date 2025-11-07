@@ -234,7 +234,7 @@ public class DownloadingGame extends AbstractAsciiGame {
     }
 
     @Override
-    public void tick(long deltaTime) {
+    public void tick(double deltaTime) {
 
     }
 

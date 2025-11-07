@@ -52,7 +52,7 @@ public class StandardAsciiUI implements AsciiUI {
     private void trySetSquareFont() {
         try {
             // Courtesy of Copilot
-            InputStream resourceStream = AbstractAsciiGame.class.getResourceAsStream("/fonts/Px437_HP_100LX_8x8.ttf");
+            InputStream resourceStream = AbstractAsciiGame.class.getResourceAsStream("/fonts/MxPlus_HP_100LX_8x8.ttf");
             if (resourceStream == null) {
                 throw new IOException("Font file not found");
             }

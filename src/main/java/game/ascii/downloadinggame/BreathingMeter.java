@@ -126,7 +126,6 @@ public class BreathingMeter {
     }
 
     private void handleBreathScore(int breathScore) {
-        System.out.println(breathScore);
         if (breathScore <= BONUS_THRESHOLD) {
             increaseBreathRate();
         }

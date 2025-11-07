@@ -80,6 +80,9 @@ public class SymbolAsciiActor implements MutableAsciiActor, AsciiActorObservable
         int yBefore = this.y;
         this.x = x;
         this.y = y;
+        if (xBefore == x && yBefore == y) {
+            return;
+        }
         notifyMove(xBefore, yBefore, x, y);
     }
 

@@ -18,3 +18,12 @@ dependencies {
 tasks.test {
     useJUnitPlatform()
 }
+
+tasks.jar {
+    manifest {
+        attributes["Main-Class"] = "Main"
+    }
+    from({
+        configurations.compileClasspath.get().map { if (it.isDirectory) it else zipTree(it) }
+    })
+}

@@ -132,6 +132,6 @@ public abstract class AbstractAsciiGame implements AsciiGame {
     }
 
     public abstract void setup();
-    public abstract void tick(long deltaTime);
+    public abstract void tick(double deltaTime);
     public abstract void fixedTick();
 }

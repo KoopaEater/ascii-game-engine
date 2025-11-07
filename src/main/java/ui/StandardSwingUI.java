@@ -1,8 +1,6 @@
 package ui;
 
 import javax.swing.*;
-import com.formdev.flatlaf.FlatLightLaf;
-
 import java.awt.*;
 import java.awt.event.KeyListener;
 
@@ -13,16 +11,7 @@ public class StandardSwingUI implements SwingUI {
     public StandardSwingUI(String title) {
         mainFrame = new JFrame(title);
         mainFrame.setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
-//        tryUseFlatLaF();
         tryUseDefaultLaF();
-    }
-
-    private void tryUseFlatLaF() {
-        try {
-            UIManager.setLookAndFeel(new FlatLightLaf());
-        } catch (Exception ex) {
-            System.err.println("Failed to initialize LaF");
-        }
     }
 
     private void tryUseDefaultLaF() {
