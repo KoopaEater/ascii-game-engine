@@ -1,13 +1,14 @@
 package actor.ascii.text;
 
 import actor.ascii.AsciiActor;
+import actor.ascii.Collider;
 import actor.ascii.SymbolAsciiActor;
+import actor.ascii.observer.AsciiActorObservable;
 import actor.ascii.observer.AsciiActorObserver;
-import actor.ascii.observer.TextAsciiActorObservable;
 
 import java.awt.*;
 
-public class SymbolTextAsciiActor implements MutableTextAsciiActor, TextAsciiActorObservable {
+public class SymbolTextAsciiActor implements MutableTextAsciiActor, AsciiActorObservable, Collider {
     private int length;
     private String text;
     private int x, y;
@@ -35,11 +36,11 @@ public class SymbolTextAsciiActor implements MutableTextAsciiActor, TextAsciiAct
     }
     private void clearSymbols() {
         for (SymbolAsciiActor actor : actors) {
-            actor.hide();
+            actor.setSymbol(' ');
         }
     }
     private void updateVisibility() {
-        for (int i = 0; i < text.length(); i++) {
+        for (int i = 0; i < length; i++) {
             if (visible) {
                 actors[i].show();
             } else {
@@ -57,7 +58,6 @@ public class SymbolTextAsciiActor implements MutableTextAsciiActor, TextAsciiAct
         for (int i = 0; i < newTextLength; i++) {
             SymbolAsciiActor actor = actors[i];
             actor.setSymbol(chars[i]);
-            actor.show();
         }
     }
 
@@ -131,5 +131,25 @@ public class SymbolTextAsciiActor implements MutableTextAsciiActor, TextAsciiAct
     @Override
     public AsciiActor[] getActors() {
         return actors;
+    }
+
+    @Override
+    public int getX() {
+        return x;
+    }
+
+    @Override
+    public int getY() {
+        return y;
+    }
+
+    @Override
+    public int getWidth() {
+        return length;
+    }
+
+    @Override
+    public int getHeight() {
+        return 1;
     }
 }

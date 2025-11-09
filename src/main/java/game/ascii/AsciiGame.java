@@ -1,5 +1,7 @@
 package game.ascii;
 
+import actor.ascii.composite.MutableCompositeAsciiActor;
+import actor.ascii.rectangle.MutableRectangleAsciiActor;
 import game.Game;
 import actor.ascii.MutableAsciiActor;
 import actor.ascii.text.MutableTextAsciiActor;
@@ -20,5 +22,7 @@ public interface AsciiGame extends Game {
     int getYSymbols();
     MutableAsciiActor createSymbolActor();
     MutableTextAsciiActor createSymbolTextActor(int length);
+    MutableCompositeAsciiActor createSymbolCompositeActor(int xSymbols, int ySymbols);
+    MutableRectangleAsciiActor createBackgroundRectangleActor(int width, int height);
     void removeActor(MutableAsciiActor actor);
 }

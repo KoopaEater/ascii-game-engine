@@ -7,7 +7,7 @@ import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;
 
-public class SymbolAsciiActor implements MutableAsciiActor, AsciiActorObservable {
+public class SymbolAsciiActor implements MutableAsciiActor, AsciiActorObservable, Collider {
     private int x, y, z;
     private char symbol;
     private Color color;
@@ -105,6 +105,16 @@ public class SymbolAsciiActor implements MutableAsciiActor, AsciiActorObservable
     @Override
     public int getZ() {
         return z;
+    }
+
+    @Override
+    public int getWidth() {
+        return 1;
+    }
+
+    @Override
+    public int getHeight() {
+        return 1;
     }
 
     @Override

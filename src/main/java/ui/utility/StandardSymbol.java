@@ -28,6 +28,10 @@ public class StandardSymbol implements Symbol {
 
     @Override
     public void setBackgroundOpaque(boolean opaque) {
+        // TODO: Find a better way to do this
+        if (!opaque) {
+            label.setBackground(new Color(0,0,0,0));
+        }
         label.setOpaque(opaque);
     }
 

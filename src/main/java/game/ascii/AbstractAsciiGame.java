@@ -1,5 +1,9 @@
 package game.ascii;
 
+import actor.ascii.composite.MutableCompositeAsciiActor;
+import actor.ascii.composite.SymbolCompositeAsciiActor;
+import actor.ascii.rectangle.BackgroundRectangleAsciiActor;
+import actor.ascii.rectangle.MutableRectangleAsciiActor;
 import engine.GameLoop;
 import engine.StandardGameLoop;
 import actor.ascii.AsciiActor;
@@ -114,6 +118,30 @@ public abstract class AbstractAsciiGame implements AsciiGame {
         AsciiActor[] symbolActors = actor.getActors();
         for (AsciiActor symbolActor : symbolActors) {
             actorMap.addActor(symbolActor);
+        }
+        return actor;
+    }
+    @Override
+    public MutableCompositeAsciiActor createSymbolCompositeActor(int xSymbols, int ySymbols) {
+        SymbolCompositeAsciiActor actor = new SymbolCompositeAsciiActor(xSymbols, ySymbols);
+        actor.addObserver(actorMap);
+        AsciiActor[][] actors = actor.getActors();
+        for (int x = 0; x < xSymbols; x++) {
+            for (int y = 0; y < ySymbols; y++) {
+                actorMap.addActor(actors[x][y]);
+            }
+        }
+        return actor;
+    }
+    @Override
+    public MutableRectangleAsciiActor createBackgroundRectangleActor(int width, int height) {
+        BackgroundRectangleAsciiActor actor = new BackgroundRectangleAsciiActor(width, height);
+        actor.addObserver(actorMap);
+        AsciiActor[][] actors = actor.getActors();
+        for (int x = 0; x < width; x++) {
+            for (int y = 0; y < height; y++) {
+                actorMap.addActor(actors[x][y]);
+            }
         }
         return actor;
     }

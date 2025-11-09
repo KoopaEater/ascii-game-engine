@@ -35,12 +35,13 @@ public class StandardAsciiActorMap implements AsciiActorMap, AsciiActorObserver 
     private void update(AsciiActor actor) {
         updateSymbol(actor);
         updateColor(actor);
-        updateBackground(actor);
     }
 
     private void update(int x, int y) {
         AsciiActor topActor = getVisibleTop(x, y);
+        AsciiActor topBackgroundActor = getVisibleTopWithBackground(x, y);
         update(topActor);
+        updateBackground(topBackgroundActor);
     }
     private void updateSymbol(AsciiActor actor) {
         int x = actor.getX();
@@ -75,6 +76,16 @@ public class StandardAsciiActorMap implements AsciiActorMap, AsciiActorObserver 
         List<AsciiActor> actorsInThisCell = actorMap[y][x];
         for (AsciiActor actor : actorsInThisCell) {
             if (actor.isVisible()) {
+                return actor;
+            }
+        }
+        return new EmptyAsciiActor(x, y);
+    }
+    private AsciiActor getVisibleTopWithBackground(int x, int y) {
+        if (!isValidSpot(x, y)) return new NoAsciiActor();
+        List<AsciiActor> actorsInThisCell = actorMap[y][x];
+        for (AsciiActor actor : actorsInThisCell) {
+            if (actor.isVisible() && actor.hasBackground()) {
                 return actor;
             }
         }
@@ -121,8 +132,9 @@ public class StandardAsciiActorMap implements AsciiActorMap, AsciiActorObserver 
         int y = actor.getY();
 
         AsciiActor top = getVisibleTop(x, y);
+        AsciiActor topBackground = getVisibleTopWithBackground(x, y);
         update(top);
-
+        updateBackground(topBackground);
     }
 
     @Override

@@ -90,7 +90,7 @@ public class StandardAsciiUI implements AsciiUI {
         return new MouseAdapter() {
             @Override
             public void mouseClicked(MouseEvent e) {
-                ClickEvent clickEvent = new StandardClickEvent(x, y);
+                ClickEvent clickEvent = new StandardClickEvent(x, y, e.getButton());
                 clickHandler.onClick(clickEvent);
             }
         };
