@@ -9,53 +9,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="19e30616-0823-4c66-8f5d-1cd6419f20f9" name="Changes" comment="KJAM25 - Snapshot: Map outline is ready">
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/Collider.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/CollisionChecker.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/composite/ColorMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/composite/CompositeAsciiActor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/composite/EmptyColorMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/composite/MutableColorMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/composite/MutableCompositeAsciiActor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/composite/SymbolCompositeAsciiActor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/rectangle/BackgroundRectangleAsciiActor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/rectangle/MutableRectangleAsciiActor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/rectangle/RectangleAsciiActor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/BikeArea.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/EnergyArea.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/ExplosionZone.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/GameOverScreen.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/GoalMarker.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Interactable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Material.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/MaterialHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/MaterialStringifier.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/MaterialWithCount.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Moveable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Player.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Recipe.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Secrets.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Sidebar.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/StandardArea.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/ThemMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/kjam25/mapBackgrounds.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/kjam25/mapColors.txt" afterDir="false" />
+    <list default="true" id="19e30616-0823-4c66-8f5d-1cd6419f20f9" name="Changes" comment="KJAM25 - Snapshot: The game is basically done">
+      <change beforePath="$PROJECT_DIR$/.idea/artifacts/ascii_game_engine_main_jar.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/artifacts/ascii_game_engine_main_jar.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/actor/ascii/EmptyAsciiActor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/EmptyAsciiActor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/actor/ascii/SymbolAsciiActor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/SymbolAsciiActor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/actor/ascii/actormap/StandardAsciiActorMap.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/actormap/StandardAsciiActorMap.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/actor/ascii/observer/TextAsciiActorObservable.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/actor/ascii/text/SymbolTextAsciiActor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/actor/ascii/text/SymbolTextAsciiActor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/game/ascii/AbstractAsciiGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/game/ascii/AbstractAsciiGame.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/game/ascii/AsciiGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/game/ascii/AsciiGame.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Constants.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/Constants.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/KJam25Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/game/ascii/kjam25/KJam25Game.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ui/StandardAsciiUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ui/StandardAsciiUI.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ui/mouse/ClickEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ui/mouse/ClickEvent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ui/mouse/NoClickEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ui/mouse/NoClickEvent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ui/mouse/StandardClickEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ui/mouse/StandardClickEvent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ui/utility/StandardSymbol.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ui/utility/StandardSymbol.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/kjam25/map.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/kjam25/mapSymbols.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -136,7 +92,7 @@
     "dart.analysis.tool.window.visible": "false",
     "git-widget-placeholder": "kjam25",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/maxka/Projects/ascii-game-engine/src/main/resources/kjam25",
+    "last_opened_file_path": "C:/Users/maxka/Projects/ascii-game-engine/src/main",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -250,7 +206,8 @@
       <workItem from="1743357583995" duration="4000" />
       <workItem from="1762525093214" duration="6359000" />
       <workItem from="1762543295314" duration="6302000" />
-      <workItem from="1762606303723" duration="42164000" />
+      <workItem from="1762606303723" duration="42590000" />
+      <workItem from="1762678142647" duration="3278000" />
     </task>
     <task id="LOCAL-00001" summary="Snapshot: IntelliJ reload and implementation for getting raw keyboard inputs">
       <option name="closed" value="true" />
@@ -356,7 +313,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762550196888</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="KJAM25 - Snapshot: The game is basically done">
+      <option name="closed" value="true" />
+      <created>1762652762665</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1762652762665</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -376,7 +341,8 @@
     <MESSAGE value="KJAM - Snapshot: BreathMeter works" />
     <MESSAGE value="KJAM - Snapshot: Game is basically done" />
     <MESSAGE value="KJAM25 - Snapshot: Map outline is ready" />
-    <option name="LAST_COMMIT_MESSAGE" value="KJAM25 - Snapshot: Map outline is ready" />
+    <MESSAGE value="KJAM25 - Snapshot: The game is basically done" />
+    <option name="LAST_COMMIT_MESSAGE" value="KJAM25 - Snapshot: The game is basically done" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
